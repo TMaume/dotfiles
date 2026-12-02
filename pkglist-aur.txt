@@ -1,6 +1,7 @@
 appimagelauncher
 argagg
 blesh-git
+bouml
 dankcalendar-bin
 dsearch-bin
 dux-files-bin
@@ -14,6 +15,7 @@ greetd-dms-greeter-bin
 iloader-bin
 neofetch
 openclaw
+qt4
 rojo-bin
 sidra-bin
 swift-bin
