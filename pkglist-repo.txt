@@ -56,6 +56,7 @@ libpulse
 libva-utils
 linux
 linux-firmware
+lshw
 mako
 man-db
 mariadb

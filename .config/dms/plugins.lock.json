@@ -11,7 +11,7 @@
     },
     "calculator": {
       "repo": "https://github.com/rochacbruno/DankCalculator",
-      "commit": "a27b80ad8c3dd42da11af83461674fb362817515"
+      "commit": "de63b2a40b823d6c08fb17dcf772251cf697e1e6"
     },
     "dankAlbumWidget": {
       "repo": "https://github.com/kmf/dank-album-widget",
@@ -24,17 +24,17 @@
     "dankGifSearch": {
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankGifSearch",
-      "commit": "7a964dad725964550734e43dbbcf88c72829d847"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "dankKDEConnect": {
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankKDEConnect",
-      "commit": "7a964dad725964550734e43dbbcf88c72829d847"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "dankStickerSearch": {
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankStickerSearch",
-      "commit": "7a964dad725964550734e43dbbcf88c72829d847"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "discordVoice": {
       "repo": "https://github.com/PandorasFox/dms-discord-widget",

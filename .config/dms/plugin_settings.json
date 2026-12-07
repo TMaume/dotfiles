@@ -1,6 +1,6 @@
 {
   "dankKDEConnect": {
-    "enabled": true,
+    "enabled": false,
     "scanSubdirectories": true,
     "selectedDeviceId": ""
   },
@@ -84,5 +84,8 @@
     "grokEnabled": false,
     "showResetCountdown": true,
     "copilotEnabled": false
+  },
+  "mediaPlayer": {
+    "enabled": false
   }
 }
