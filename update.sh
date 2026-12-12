@@ -30,6 +30,11 @@ elif [ -d "$HOME/.vscode/extensions" ]; then
     ls "$HOME/.vscode/extensions/" | sed -E 's/-[0-9]+\.[0-9]+\.[0-9]+(-linux-x64)?$//' | grep -v '^extensions\.json$' > ~/vscode-extensions.txt
 fi
 
+# Exporte les paquets globaux pnpm (ex: playwright)
+if command -v pnpm &> /dev/null && command -v jq &> /dev/null; then
+    pnpm ls -g --depth=0 --json 2>/dev/null | jq -r '.[0].dependencies // {} | keys[]' > ~/pnpm-globals.txt || true
+fi
+
 # Exporte les services, timers et sockets activés (hors services matériels comme throttled)
 if systemctl list-unit-files --state=enabled --no-pager &> /dev/null; then
     systemctl list-unit-files --state=enabled --no-pager \
@@ -149,7 +154,10 @@ PATHS_TO_ADD=(
     ~/pkglist-aur.txt
     ~/pkglist-flatpak.txt
     ~/vscode-extensions.txt
+    ~/pnpm-globals.txt
     ~/services-list.txt
+    ~/.gemini/GEMINI.md
+    ~/.gemini/config/skills/
     ~/.dotfiles-system/
     ~/bases_de_donnees_backup.sql
     ~/install.sh

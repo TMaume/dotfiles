@@ -145,6 +145,21 @@ if command -v pipx &> /dev/null; then
     fi
 fi
 
+# Restauration des paquets globaux pnpm (ex: playwright) et des navigateurs
+if [ -f "$HOME/pnpm-globals.txt" ] && command -v pnpm &> /dev/null; then
+    echo "Restauration des paquets globaux pnpm..."
+    xargs -r pnpm add -g < "$HOME/pnpm-globals.txt" || true
+    if command -v playwright &> /dev/null; then
+        echo "Installation du navigateur Chromium pour Playwright..."
+        playwright install chromium || true
+    fi
+fi
+
+# Rappel pour le SDK iOS xtool si installé
+if command -v xtool &> /dev/null && [ ! -d "$HOME/.swiftpm/swift-sdks/darwin.artifactbundle" ]; then
+    echo "ℹ️ xtool détecté sans SDK iOS : exécutez 'xtool setup' pour installer le SDK Darwin."
+fi
+
 echo -e "\n=== 6. Restauration des configurations système (/etc) et optimisations ==="
 if [ -d "$HOME/.dotfiles-system/etc" ]; then
     echo "Copie des fichiers universels vers /etc..."

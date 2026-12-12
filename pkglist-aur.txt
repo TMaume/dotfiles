@@ -19,6 +19,7 @@ qt4
 rojo-bin
 sidra-bin
 swift-bin
+swiftlint
 ubridge
 vesktop
 visual-studio-code-bin
