@@ -83,7 +83,8 @@
     "openRouterEnabled": false,
     "grokEnabled": false,
     "showResetCountdown": true,
-    "copilotEnabled": false
+    "copilotEnabled": false,
+    "mistralEnabled": false
   },
   "mediaPlayer": {
     "enabled": false
