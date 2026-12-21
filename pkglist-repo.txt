@@ -15,6 +15,7 @@ ccache
 cmake
 cups
 cups-pk-helper
+discord
 dnsmasq
 docker
 docker-buildx
@@ -40,6 +41,7 @@ gamescope
 gemini-cli
 git
 github-cli
+gnome-keyring
 go
 godot
 gping
