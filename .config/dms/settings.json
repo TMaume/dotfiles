@@ -219,8 +219,8 @@
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowCompactMode": true,
-          "focusedWindowSize": 0
+          "focusedWindowSize": 0,
+          "focusedWindowShowAppName": false
         }
       ],
       "centerWidgets": [
@@ -242,20 +242,43 @@
           "enabled": true
         },
         {
-          "id": "cpuTemp",
+          "id": "sysmon",
           "enabled": false,
-          "minimumWidth": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "temp"
+              ]
+            }
+          ]
         },
         {
-          "id": "cpuUsage",
+          "id": "sysmon",
           "enabled": false,
-          "minimumWidth": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": false,
-          "minimumWidth": true,
-          "showInGb": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "systemTray",
@@ -292,7 +315,7 @@
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -414,8 +437,8 @@
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowCompactMode": true,
-          "focusedWindowSize": 0
+          "focusedWindowSize": 0,
+          "focusedWindowShowAppName": false
         }
       ],
       "centerWidgets": [
@@ -425,20 +448,43 @@
       ],
       "rightWidgets": [
         {
-          "id": "cpuTemp",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "temp"
+              ]
+            }
+          ]
         },
         {
-          "id": "cpuUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true,
-          "showInGb": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "systemTray",
@@ -534,8 +580,8 @@
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowCompactMode": true,
-          "focusedWindowSize": 0
+          "focusedWindowSize": 0,
+          "focusedWindowShowAppName": false
         }
       ],
       "centerWidgets": [
@@ -545,20 +591,43 @@
       ],
       "rightWidgets": [
         {
-          "id": "cpuTemp",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "temp"
+              ]
+            }
+          ]
         },
         {
-          "id": "cpuUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true,
-          "showInGb": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "systemTray",
@@ -662,24 +731,53 @@
         "transparency": 0.8,
         "colorMode": "primary",
         "customColor": "#ffffff",
-        "showCpu": true,
-        "showCpuGraph": true,
-        "showCpuTemp": true,
-        "showGpuTemp": false,
-        "gpuPciId": "",
-        "showMemory": true,
-        "showMemoryGraph": true,
-        "showNetwork": true,
-        "showNetworkGraph": true,
-        "showDisk": true,
         "showTopProcesses": false,
         "topProcessCount": 3,
         "topProcessSortBy": "cpu",
-        "layoutMode": "auto",
         "graphInterval": 60,
         "displayPreferences": [
           "all"
-        ]
+        ],
+        "metrics": [
+          {
+            "device": "cpu",
+            "vals": [
+              "usage",
+              "temp"
+            ],
+            "graph": true,
+            "on": true
+          },
+          {
+            "device": "memory",
+            "vals": [
+              "used"
+            ],
+            "graph": true,
+            "on": true
+          },
+          {
+            "device": "net",
+            "vals": [
+              "down",
+              "up"
+            ],
+            "graph": true,
+            "on": true
+          },
+          {
+            "device": "disk",
+            "vals": [
+              "read",
+              "write",
+              "space"
+            ],
+            "graph": true,
+            "on": true
+          }
+        ],
+        "layout": "tiles",
+        "style": "icon"
       }
     },
     {
@@ -708,7 +806,7 @@
       "trigger": "qrg"
     }
   },
-  "configVersion": 42,
+  "configVersion": 52,
   "radiusStrength": 38,
   "dockConfigs": [
     {
@@ -728,6 +826,7 @@
       "spacing": 8,
       "itemSpacing": 4,
       "margin": 4,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": true,
@@ -735,10 +834,12 @@
       "smartAutoHide": true,
       "useOverlayLayer": true,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": true,
       "groupByApp": true,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "line",
@@ -796,7 +897,6 @@
       "date": true
     }
   },
-  "notificationAnimationDuration": 400,
   "dmsWindowsFloatingSeeded": [
     "niri"
   ],
@@ -846,25 +946,75 @@
       "row": 0
     },
     {
-      "id": "network",
+      "id": "sysmon",
       "w": 1,
       "h": 2,
       "col": 2,
-      "row": 4
+      "row": 4,
+      "instanceId": "network-5",
+      "config": {
+        "layout": "tiles",
+        "style": "icon",
+        "graphInterval": 300,
+        "metrics": [
+          {
+            "device": "net",
+            "vals": [
+              "down",
+              "up"
+            ],
+            "graph": true,
+            "on": true
+          }
+        ]
+      }
     },
     {
-      "id": "cpu",
+      "id": "sysmon",
       "w": 2,
       "h": 1,
       "col": 0,
-      "row": 4
+      "row": 4,
+      "instanceId": "cpu-6",
+      "config": {
+        "layout": "tiles",
+        "style": "icon",
+        "graphInterval": 300,
+        "metrics": [
+          {
+            "device": "cpu",
+            "vals": [
+              "usage",
+              "temp"
+            ],
+            "graph": true,
+            "on": true
+          }
+        ]
+      }
     },
     {
-      "id": "memory",
+      "id": "sysmon",
       "w": 2,
       "h": 1,
       "col": 0,
-      "row": 5
+      "row": 5,
+      "instanceId": "memory-7",
+      "config": {
+        "layout": "tiles",
+        "style": "icon",
+        "graphInterval": 300,
+        "metrics": [
+          {
+            "device": "memory",
+            "vals": [
+              "used"
+            ],
+            "graph": true,
+            "on": true
+          }
+        ]
+      }
     }
   ],
   "lockScreenWidgetInstances": [
@@ -1091,5 +1241,7 @@
   "lockAtStartup": true,
   "blurLayerOutlineOpacity": 0,
   "blurForegroundLayers": true,
-  "iconThemePerMode": false
+  "iconThemePerMode": false,
+  "motionDuration": 0,
+  "controlCenterColumns": 8
 }

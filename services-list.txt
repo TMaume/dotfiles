@@ -3,6 +3,7 @@ cups.socket
 firewalld.service
 fstrim.timer
 greetd.service
+man-db.timer
 NetworkManager-dispatcher.service
 NetworkManager.service
 paccache.timer

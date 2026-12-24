@@ -1,11 +1,11 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
 format = """
-[░▒▓](#d2d2d1)\
+[░▒▓](#ffffff)\
 $os\
-[](bg:#b6b6b6 fg:#d2d2d1)\
+[](bg:#e2e2e2 fg:#ffffff)\
 $directory\
-[](fg:#b6b6b6 bg:#2a2a2a)\
+[](fg:#e2e2e2 bg:#2a2a2a)\
 $git_branch\
 $git_status\
 [](fg:#2a2a2a bg:#201f1f)\
@@ -20,7 +20,7 @@ $time\
 \n$character"""
 
 [directory]
-style = "fg:#292a2b bg:#b6b6b6"
+style = "fg:#464849 bg:#e2e2e2"
 format = "[ $path ]($style)"
 truncation_length = 3
 truncation_symbol = "…/"
@@ -34,11 +34,11 @@ truncation_symbol = "…/"
 [git_branch]
 symbol = ""
 style = "bg:#2a2a2a"
-format = '[[ $symbol $branch ](fg:#d2d2d1 bg:#2a2a2a)]($style)'
+format = '[[ $symbol $branch ](fg:#ffffff bg:#2a2a2a)]($style)'
 
 [git_status]
 style = "bg:#2a2a2a"
-format = '[[($all_status$ahead_behind )](fg:#d2d2d1 bg:#2a2a2a)]($style)'
+format = '[[($all_status$ahead_behind )](fg:#ffffff bg:#2a2a2a)]($style)'
 
 [nodejs]
 symbol = ""
@@ -69,15 +69,15 @@ format = '[[ $symbol ($version) ](fg:#c8c6c6 bg:#201f1f)]($style)'
 disabled = false
 time_format = "%R" # Hour:Minute Format
 style = "bg:#1c1b1b"
-format = '[[  $time ](fg:#c4c7c7 bg:#1c1b1b)]($style)'
+format = '[[  $time ](fg:#c4c7c8 bg:#1c1b1b)]($style)'
 
 [os]
-style = "bg:#d2d2d1 fg:#2f3131"
+style = "bg:#ffffff fg:#2f3131"
 format = "[ $symbol ]($style)"
 disabled = false
 
 [character]
-success_symbol = "[❯](#d2d2d1)"
+success_symbol = "[❯](#ffffff)"
 error_symbol = "[❯](#ffb4ab)"
 
 [os.symbols]

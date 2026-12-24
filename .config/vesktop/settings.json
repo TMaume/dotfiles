@@ -2,8 +2,8 @@
     "discordBranch": "stable",
     "minimizeToTray": true,
     "arRPC": true,
-    "splashColor": "rgb(240, 222, 222)",
-    "splashBackground": "rgb(39, 29, 29)",
+    "splashColor": "rgb(224, 227, 232)",
+    "splashBackground": "rgb(28, 32, 36)",
     "spellCheckLanguages": [
         "en-US",
         "en",

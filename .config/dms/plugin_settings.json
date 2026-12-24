@@ -84,7 +84,8 @@
     "grokEnabled": false,
     "showResetCountdown": true,
     "copilotEnabled": false,
-    "mistralEnabled": false
+    "mistralEnabled": false,
+    "pinnedLimits": "{\"claude\":[\"5h\"],\"codex\":[\"5h\"],\"copilot\":[\"Premium Requests\"],\"opencode\":[\"Rolling\"],\"zai\":[\"5h\"],\"kimi\":[\"5h\"],\"deepseek\":[\"balance\"],\"openrouter\":[\"balance\"],\"mistral\":[\"API\"],\"grok\":[\"Billing\"],\"antigravity\":[\"Gemini Models - Weekly Limit Remaining\"]}"
   },
   "mediaPlayer": {
     "enabled": false
