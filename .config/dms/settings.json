@@ -315,7 +315,7 @@
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
-      "batteryColorMode": "lowcharging",
+      "batteryColorMode": "theme",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -806,7 +806,7 @@
       "trigger": "qrg"
     }
   },
-  "configVersion": 52,
+  "configVersion": 55,
   "radiusStrength": 38,
   "dockConfigs": [
     {
@@ -858,7 +858,7 @@
       "maxVisibleRunningApps": 0,
       "showOverflowBadge": true,
       "showTrash": false,
-      "trashFileManager": "nautilus",
+      "trashFileManager": "default",
       "trashCustomCommand": "",
       "magnification": false,
       "magnificationScale": 130,

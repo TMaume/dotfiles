@@ -67,7 +67,6 @@ libva-utils
 linux
 linux-firmware
 lshw
-mako
 man-db
 mariadb
 matugen
@@ -106,6 +105,7 @@ python-qrcode
 python-virtualenv
 qemu-base
 qt5-tools
+qt6-imageformats
 quickshell
 reflector
 ripgrep
@@ -150,6 +150,7 @@ wine
 wireplumber
 wireshark-qt
 wl-clipboard
+wlr-randr
 woff2-font-awesome
 wpa_supplicant
 xdg-desktop-portal-gnome
